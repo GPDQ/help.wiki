@@ -1,4 +1,5 @@
 ### Content
+* [Intro](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#intro)
 * [How to find the right place in code?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-got-message-i-want-to-correct-how-to-find-the-right-place-in-code)
 * [How to make change?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-found-the-correct-place-in-code-how-do-i-make-changes)
 * [How to mark a line for a change later?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-found-the-correct-place-in-code-but-i-dont-know-what-to-change-the-message-to-how-do-i-mark-it-for-later)
