@@ -58,10 +58,10 @@ Each 2 weeks we will review all the proposed corrections and release the approve
 6. Click green button "Submit new issue"
 
 7. This issue is now saved. You can see all open issues in "Issues" tab:
-https://github.com/GPDQ/help/blob/master/imgs/Screen%20Shot%202017-10-13%20at%2008.51.49.png
+![](https://github.com/GPDQ/help/blob/master/imgs/Screen%20Shot%202017-10-13%20at%2008.51.49.png)
 
 8. The link you used for specific file is changed to a nice preview of the line to be corrected:
-https://github.com/GPDQ/help/blob/master/imgs/Screen%20Shot%202017-10-13%20at%2008.52.07.png
+![](https://github.com/GPDQ/help/blob/master/imgs/Screen%20Shot%202017-10-13%20at%2008.52.07.png)
 
 9. Other users can comment on it and make suggestions. When you agree on final fix, make the fix and change issue status to "Resolved" by pressing "Close issue":
-https://github.com/GPDQ/help/blob/master/imgs/Screen%20Shot%202017-10-13%20at%2008.52.11.png
+![](https://github.com/GPDQ/help/blob/master/imgs/Screen%20Shot%202017-10-13%20at%2008.52.11.png)
