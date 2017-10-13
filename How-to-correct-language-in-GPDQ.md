@@ -28,6 +28,13 @@ Each 2 weeks we will review all the proposed corrections and release the approve
 
 5. Now you can find the line number with the incorrect message
 
+6. **What if the message was not found?**
+The message may be hardcoded in the application itself. In that case repeat points 1-5 but instead of visiting https://github.com/GPDQ/GPDQ-Server try: 
+* https://github.com/GPDQ/GPDQ-iOS-Patient 
+* https://github.com/GPDQ/GPDQ-iOS-Doctor 
+* https://github.com/GPDQ/GPDQ-Android-Patient
+* https://github.com/GPDQ/GPDQ-Android-Doctor
+
 ### I've found the correct place in code. How do I make changes?
 
 1. Before the changes are done, you need to select where they will be saved. We have special copy of code created (called a branch) under the name copy-review. Please select it from the dropdown in the left corner:
