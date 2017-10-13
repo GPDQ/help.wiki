@@ -1,16 +1,18 @@
+### Content
+* [How to find the right place in code?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-got-message-i-want-to-correct-how-to-find-the-right-place-in-code)
+* [How to make change?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-found-the-correct-place-in-code-how-do-i-make-changes)
+* [How to mark a line for a change later?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-found-the-correct-place-in-code-but-i-dont-know-what-to-change-the-message-to-how-do-i-mark-it-for-later)
+
+### Intro 
+
 To correct language errors in GPDQ you need to follow 3 steps:
 1. When you see a message you do not like and write it down (mobile app or backend - doesn't matter)
 2. Find it in our code
 3. Change it
 
-
 The changes are not published immediately, so you will not see the result in mobile app or in the backend instantly. Your change is saved as proposed correction.
 Each 2 weeks we will review all the proposed corrections and release the approved language.
 
-Content:
-* [How to find the right place in code?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-got-message-i-want-to-correct-how-to-find-the-right-place-in-code)
-* [How to make change?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-found-the-correct-place-in-code-how-do-i-make-changes)
-* [How to mark a line for a change later?](https://github.com/GPDQ/help/wiki/How-to-correct-language-in-GPDQ#ive-found-the-correct-place-in-code-but-i-dont-know-what-to-change-the-message-to-how-do-i-mark-it-for-later)
 
 ### I've got message I want to correct. How to find the right place in code?
 
